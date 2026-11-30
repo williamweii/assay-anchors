@@ -543,3 +543,4 @@
 {"anchored_at": "2026-11-29T06:41:43+00:00", "date": "2026-11-29", "head_hash": "9b80175f4d8bf089d02df596c7044b96273a53edd6048cc6984386a33ba95a8d", "n_entries": 27015, "seq": 27015}
 {"anchored_at": "2026-11-30T00:36:50+00:00", "date": "2026-11-30", "head_hash": "9f9e46aeba362f7738e85e8b3f438b299d51eb01b395c2c4db454e2252105598", "n_entries": 27028, "seq": 27028}
 {"anchored_at": "2026-11-30T03:37:11+00:00", "date": "2026-11-30", "head_hash": "40bc6617051a1f75213a2d5c51120fe6fb070737a43dc81ee566b3a9866628f4", "n_entries": 27052, "seq": 27052}
+{"anchored_at": "2026-11-30T04:40:19+00:00", "date": "2026-11-30", "head_hash": "14f1ca917156b1e392744acde4d0112b0b77fc1b3c0421c1319331cf244fa44e", "n_entries": 27059, "seq": 27059}
