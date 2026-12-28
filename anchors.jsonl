@@ -726,3 +726,4 @@
 {"anchored_at": "2026-12-26T10:36:12+00:00", "date": "2026-12-26", "head_hash": "7bba56b72191e0e5fad809980b70d76f17620ab579faa63ede25db8dca82936e", "n_entries": 28462, "seq": 28462}
 {"anchored_at": "2026-12-27T02:31:07+00:00", "date": "2026-12-27", "head_hash": "bc9bbfd2da72ad4a050ef9c22579930cf4936c7038242e1f84a3a5a4a55ec0b2", "n_entries": 28463, "seq": 28463}
 {"anchored_at": "2026-12-27T09:44:30+00:00", "date": "2026-12-27", "head_hash": "e483cab4c399b63a75eb050b8e0001ea9f2ff2aa932938298bf9c9e4828787aa", "n_entries": 28464, "seq": 28464}
+{"anchored_at": "2026-12-28T00:30:07+00:00", "date": "2026-12-28", "head_hash": "638fdc4e3b85f54a1814176ec93b7a86c3e16b24d44d75e21edf81a19520ada4", "n_entries": 28495, "seq": 28495}
